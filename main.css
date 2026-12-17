@@ -161,3 +161,25 @@ a {
 .aside-divider {
     margin: 1em;
 }
+
+.album-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 40px;
+padding: 15px;
+
+border-style: dotted;
+padding: 2em;
+margin-bottom: 2em;
+border-radius: 25px;
+border-color: #F2B5D4;
+}
+
+.album img {
+    width: 100%;
+    height: auto;
+}
+
+.album p {
+    margin-top: 6px;
+}
