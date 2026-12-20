@@ -224,3 +224,23 @@ border-color: #F2B5D4;
 .film-poster p {
     font-size: 0.9rem;
 }
+
+.my-blinkie {
+    border: dashed;
+    border-radius: 15px;
+    border-color: #F2B5D4;
+    margin-top: 10px;
+    height: 150px;
+    width: 180px;
+    position: relative;
+    text-align: center;
+}
+
+.my-blinkie-title {
+    position: absolute;
+    top: -13px;
+    left: 75px;
+    background-color: #33284A;
+    font-weight: bold;
+    color: #F2B5D4;;
+}
