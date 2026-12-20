@@ -76,9 +76,7 @@ body {
     justify-content: center;
     align-items: center;
     gap: 10px;
-
     width: 200px;
-
 }
 
 a {
@@ -166,13 +164,11 @@ a {
 display: grid;
 grid-template-columns: repeat(3, 1fr);
 gap: 40px;
-padding: 15px;
-
 border-style: dotted;
 padding: 2em;
 margin-bottom: 2em;
 border-radius: 25px;
-border-color: #F2B5D4;
+border-color: #F2B5D4;;
 }
 
 .album img {
